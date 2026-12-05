@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黑马程序员 - 未来半年学习计划定制</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- 头部 -->
+    <header class="header">
+      <h1>未来半年学习计划定制</h1>
+      <p class="subtitle">黑马程序员 · 智能学习规划</p>
+    </header>
+
+    <!-- 表单卡片 -->
+    <section class="card form-card">
+      <h2>填写学生信息</h2>
+      <form id="planForm">
+        <div class="form-item">
+          <label for="name">姓名：</label>
+          <input type="text" id="name" name="name" placeholder="请输入姓名" required>
+        </div>
+
+        <div class="form-item">
+          <label for="age">年龄：</label>
+          <input type="number" id="age" name="age" min="15" max="60" placeholder="请输入年龄" required>
+        </div>
+
+        <div class="form-item">
+          <label for="education">学历：</label>
+          <select id="education" name="education">
+            <option value="硕士及以上">硕士及以上</option>
+            <option value="本科" selected>本科</option>
+            <option value="专升本">专升本</option>
+            <option value="专科">专科</option>
+            <option value="其他">其他</option>
+          </select>
+        </div>
+
+        <div class="form-item">
+          <label for="background">编程基础：</label>
+          <select id="background" name="background">
+            <option value="零基础">零基础</option>
+            <option value="有部分基础">有部分基础</option>
+            <option value="有工作经验">有工作经验</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-generate" id="btnGenerate">
+          🚀 生成学习计划
+        </button>
+      </form>
+    </section>
+
+    <!-- 结果卡片 -->
+    <section class="card result-card" id="resultCard" hidden>
+      <h2 id="resultTitle">学习计划</h2>
+      <div class="result-body" id="resultBody"></div>
+      <div class="excel-path" id="excelPath"></div>
+    </section>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

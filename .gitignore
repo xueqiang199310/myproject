@@ -1,0 +1,13 @@
+# 密钥文件（含 API Key，禁止上传）
+.env
+.env.*
+!.env.example
+
+# Python 缓存和虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 程序运行时生成的文件
+output/
